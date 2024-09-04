@@ -1,1 +1,3 @@
-This was a train wreck. I followed the instructions to the best of my abilities, and it all seemed to work, but when it came to actually produce the deliverable, none of the pings or internet connections worked. I don't know why.
+The lab did not go well first try- I was up against the deadline and getting annoyed with the assignment.
+
+Coming back to this later, I learned that I had put the wrong IP address into the WAN. Fixed that, and everything worked perfectly.
