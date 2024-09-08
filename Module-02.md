@@ -37,10 +37,10 @@ The highlighted portion of the above screenshot shows the reply code of the case
 The above screenshot shows the source (responding server) as VMware_a1:00:31, and that it is not authoritative.
 
 8:
-A (Address): Most common type, they take domain names and return their IPv4 address.
-AAAA: IPv6 equivalent of A.
-PTR (Pointer): Opposite of A / AAAA. Takes in IPv4 / IPv6 addresses and returns a domain name.
-CNAME (Canonical Name): Used to redirect users from a similarly named domain to the main domain.
-NS (Name Server): Gives a list of authoritative name servers that preside over whichever domain you're asking for.
-TXT (Text): Stores text.
-MX (Mail Exchanger): Passes along received emails to another mail server.
+* A (Address): Most common type, they take domain names and return their IPv4 address.
+* AAAA: IPv6 equivalent of A.
+* PTR (Pointer): Opposite of A / AAAA. Takes in IPv4 / IPv6 addresses and returns a domain name.
+* CNAME (Canonical Name): Used to redirect users from a similarly named domain to the main domain.
+* NS (Name Server): Gives a list of authoritative name servers that preside over whichever domain you're asking for.
+* TXT (Text): Stores text.
+* MX (Mail Exchanger): Passes along received emails to another mail server.
