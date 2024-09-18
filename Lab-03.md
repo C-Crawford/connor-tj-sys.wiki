@@ -7,4 +7,4 @@ Commands of note:
 
 How to set static IP in CentOS:
 
-Log in, enter “nmtui” command to access NetworkManager TUI. Select edit connection, then the current ethernet connection (highlighted by default). Scroll down and change IPv4 Configuration from automatic to manual, then select <Show>. Enter the IP address in the Address field, then scroll down and select \<Ok>.
+Log in, enter “nmtui” command to access NetworkManager TUI. Select edit connection, then the current ethernet connection (highlighted by default). Scroll down and change IPv4 Configuration from automatic to manual, then select \<Show>. Enter the IP address in the Address field, then scroll down and select \<Ok>.
