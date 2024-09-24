@@ -1,4 +1,4 @@
-NOTE: All commands below require sudo access.
+NOTE: Most commands below require sudo access.
 
 How to create groups:
 * mkgrp [group name]
