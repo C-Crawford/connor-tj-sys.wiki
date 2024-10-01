@@ -30,13 +30,18 @@ Tips (Copy Pasted)
 ---
 
 **THE PLAN**
+
 1. EDIT VM PROPERTIES
 * * Assign fw01 network adapter 1 to wan, 2 to lan
 * * Assign ad01 1 cpu / 4 mem / 40 hd1 / 40 hd2 / lsi logic sas scsi / lan-connor network adapter 1
+
 2: Do lab 1, pretty much
 * * **REMEMBER TO PUT 10.0.17.102 INTO THE WAN**
+
 3: Do lab 2
+
 4: Do lab 3
+
 5: Do lab 4:
 * * **REMEMBER: THE DOC HAS "DOCUMENTATION DRIFT".**
 * * **PUTTY IS NOT NECESSARY.**
